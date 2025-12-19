@@ -1,0 +1,22 @@
+{
+  "menu": [
+    {
+      "id": 1766079950107,
+      "name": "Manty",
+      "description": "",
+      "price": "2 890"
+    },
+    {
+      "id": 1766080377848,
+      "name": "Manty",
+      "description": "Steamed dumpling with minced meat and onions",
+      "price": "2 890"
+    },
+    {
+      "id": 1766080875463.5823,
+      "name": "Tashkent plov",
+      "description": "A fragrant, slightly moist and deeply savory rice dish cooked with tender meat, carrots, and spices in the classic Uzbek style.",
+      "price": "3 290"
+    }
+  ]
+}
